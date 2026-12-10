@@ -67,13 +67,6 @@ No installation or build step is needed.
 
 ---
 
-
-## Disclaimer
-
-StyleKart is a student portfolio project made for learning. All brand names, logos, text, and products are fictional and original. It is not a real store.
-
----
-
 ## Author
 
 **Shankar Sala**
