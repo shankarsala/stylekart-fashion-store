@@ -2,7 +2,7 @@
 
 A responsive, multi-page fashion e-commerce website UI built with **HTML5 and CSS3 only** (no JavaScript, no frameworks). The layout is inspired by popular fashion marketplaces, while all branding and content are original.
 
-**Repository:** https://github.com/shankarsala/stylekart-fashion-store
+
 
 ---
 
@@ -67,13 +67,6 @@ No installation or build step is needed.
 
 ---
 
-## Future Improvements
-
-- Add JavaScript for a working cart, wishlist, and search
-- Add product filtering and sorting
-- Add dark mode
-
----
 
 ## Disclaimer
 
